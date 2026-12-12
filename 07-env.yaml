@@ -1,0 +1,17 @@
+apiVersion: v1
+kind: pod
+metadata:
+  name: env-demo
+spec:
+  containers:
+  - name: nginx
+    image: nginx:1.26
+    ports:
+    - containerPort: 80
+    env:
+    - name: course
+      value: kubernetes
+    - name: trainer
+      value: siva
+    - name: duration
+      value: "15hr"
